@@ -1,8 +1,38 @@
-# React + Vite
+# 🧭 Responsive Navbar & Auth Screens
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A navigation bar that grew into a React front end with dark mode and account screens.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18-61DAFB) ![Vite](https://img.shields.io/badge/Vite-5-646CFF) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[Live demo](https://s-kumar00.github.io/Navbar/)** (account features need a backend)
+
+## Features
+
+- Responsive navbar with mobile menu
+- Light/dark mode saved in the browser
+- Login and sign-up forms with client-side validation
+- Google sign-in through Firebase
+- Three-step password reset screen
+- Profile dropdown with sign out and persisted login
+
+**Tech:** React, Vite, React Router, Redux Toolkit, Tailwind CSS, Axios, Firebase
+
+## Run locally
+
+Create `.env` with `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_MESSAGING_SENDER_ID`,
+`VITE_FIREBASE_APP_ID` and `VITE_ADMIN_EMAIL`, and set your project in `src/firebase.js`.
+
+```bash
+npm install
+npm run dev
+```
+
+Account features expect an API with `/api/auth/*` routes at `http://localhost:8000`
+(not included here).
+
+## Status
+
+Learning project. About, Contact, Shop, Cart and admin pages are placeholders, and the
+protected `/shop` route does not render the Shop page yet.
+
+Built by [Sikandar Kumar](https://github.com/s-kumar00).
